@@ -27,4 +27,8 @@ The Bennett family mystery has dedicated game, support and privacy pages:
 - [Support](https://svzdev.github.io/his-last-call-support.html)
 - [Privacy](https://svzdev.github.io/his-last-call-privacy-policy.html)
 
-Legacy Zooli and previous working-title URLs redirect to these pages. The main Merge Arsenal site is unchanged.
+Previous working-title URLs redirect to these pages. The main Merge Arsenal site is unchanged.
+
+## Tank Vanguard
+
+[Game and support](https://svzdev.github.io/tank-vanguard-marketing.html) · [iOS Privacy Policy](https://svzdev.github.io/tank-vanguard-privacy-policy.html)
