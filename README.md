@@ -32,3 +32,9 @@ Previous working-title URLs redirect to these pages. The main Merge Arsenal site
 ## Tank Vanguard
 
 [Game and support](https://svzdev.github.io/tank-vanguard-marketing.html) · [iOS Privacy Policy](https://svzdev.github.io/tank-vanguard-privacy-policy.html)
+
+## Solitaire Shores: TriPeaks
+
+- [Game](https://svzdev.github.io/solitaire-shores.html)
+- [Support](https://svzdev.github.io/solitaire-shores-support.html)
+- [Privacy](https://svzdev.github.io/solitaire-shores-privacy-policy.html)
