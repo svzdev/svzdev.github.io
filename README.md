@@ -38,3 +38,7 @@ Previous working-title URLs redirect to these pages. The main Merge Arsenal site
 - [Game](https://svzdev.github.io/solitaire-shores.html)
 - [Support](https://svzdev.github.io/solitaire-shores-support.html)
 - [Privacy](https://svzdev.github.io/solitaire-shores-privacy-policy.html)
+
+## Sueca
+
+[Game](https://svzdev.github.io/sueca.html) · [Support](https://svzdev.github.io/sueca.html#support) · [Privacy](https://svzdev.github.io/sueca.html#privacy)

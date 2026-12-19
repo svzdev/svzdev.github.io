@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sueca · SVZ Team</title>
+<meta name="description" content="Play Sueca offline on iPhone and iPad. Game support and privacy policy in English and Portuguese.">
+<link rel="icon" href="assets/sueca-icon.png">
+<link rel="apple-touch-icon" href="assets/sueca-icon.png">
+<meta name="theme-color" content="#073e32">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf8ee;color:#183e37;font:1.05rem/1.65 system-ui,sans-serif}
+html:not([lang="en"]) [lang="en"].copy,html:not([lang="pt-PT"]) [lang="pt-PT"].copy,html:not([lang="pt-BR"]) [lang="pt-BR"].copy{display:none}
+a{color:inherit;text-underline-offset:4px}
+a:hover{ text-decoration-thickness:2px }
+header,#game{background:#073e32;color:#fff9e7}
+.bar,nav,.brand,.hero{display:flex;align-items:center;gap:1.4rem}
+.bar,.hero,article,footer{width:min(92%,1040px);margin:auto}
+.bar{padding:18px 0;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #ffffff29}
+.brand{text-decoration:none;font:bold 1.6rem Georgia,serif;gap:.6rem}
+.brand img{border-radius:22%}
+nav{margin-left:auto;font-size:.94rem}
+nav a{padding:10px 0}
+select{background:#0c5042;border:1px solid #ffffff66;color:white;border-radius:8px;padding:10px;font:inherit;font-size:1rem;max-width:100%}
+#game{background:radial-gradient(ellipse at 72% 58%,#10755b,transparent 60%),#073e32}
+.hero{justify-content:space-around;padding:clamp(36px,6vw,78px) 0}
+.intro{max-width:31rem}
+h1,h2{font: bold clamp(2rem,5vw,3.5rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:0 0 1.2rem}
+h1{font-size:clamp(4.2rem,9vw,7rem);color:#ffde92}
+h3{font-size:1.18rem;margin:1.7rem 0 .3rem}
+p{margin:.35rem 0 1rem}
+.label{font-size:.81rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase}
+.shot{width:min(31%,270px);height:auto;border-radius:26px;outline:1px solid #ffdf9780;box-shadow:0 16px 40px #00251db3}
+article,footer{max-width:740px;padding:3.2rem 0;border-bottom:1px solid #17433733;overflow-wrap:anywhere}
+article a{color:#006651;font-weight:600}
+footer{font-size:.94rem;padding:1.5rem 0}
+@media(max-width:740px){
+.bar{gap:4px}.brand{font-size:1.2rem}nav{order:3;width:100%;justify-content:center;margin:6px 0 0}
+.hero{flex-direction:column}.shot{width:min(78%,265px)}article,.intro{padding-inline:6px}
+}
+</style>
+<script>
+const choose = tag => {
+  const parts = tag.toLowerCase().split('-')
+  if (parts[0] === 'pt') return parts.includes('br') ? 'pt-BR' : 'pt-PT'
+  if (parts[0] === 'en') return 'en'
+}
+const lang = choose(new URLSearchParams(location.search).get('lang') || '') ||
+  (navigator.languages || []).map(choose).find(Boolean) || choose(navigator.language || '') || 'en'
+document.documentElement.lang = lang
+</script>
+</head>
+<body>
+<header><div class="bar">
+<a href="#game" class="brand"><img src="assets/sueca-icon.png" width="42" height="42" alt="">Sueca</a>
+<nav>
+<a href="#support"><span class="copy" lang="en">Support</span><span class="copy" lang="pt-PT">Apoio</span><span class="copy" lang="pt-BR">Suporte</span></a>
+<a href="#privacy"><span class="copy" lang="en">Privacy</span><span class="copy" lang="pt-PT">Privacidade</span><span class="copy" lang="pt-BR">Privacidade</span></a>
+</nav>
+<select aria-label="Language / Idioma" hidden>
+<option lang="en" value="en">English</option>
+<option lang="pt-PT" value="pt-PT">Português (Portugal)</option>
+<option lang="pt-BR" value="pt-BR">Português (Brasil)</option>
+</select>
+</div></header>
+<main>
+<section id="game"><div class="hero">
+<div class="intro">
+<p class="label">iPhone &amp; iPad</p>
+<h1>Sueca</h1>
+<div class="copy" lang="en">
+<p>Your partner has the ace. Do you give them your seven or save it for later?</p>
+<p>Team up with Miguel against Ana and João. Win tricks, count the points and be the first team to reach four match points. Practise with a replayable guided hand, then choose your table and deck.</p>
+<strong>Play offline. No ads or in-app purchases.</strong>
+</div>
+<div class="copy" lang="pt-PT">
+<p>O seu parceiro jogou o ás. Dá-lhe a manilha ou guarda-a para mais tarde?</p>
+<p>Faça equipa com o Miguel e enfrente a Ana e o João. Ganhe vazas e conte os pontos. A primeira equipa a chegar aos quatro pontos vence o jogo. Pode repetir a mão de treino e escolher a mesa e o baralho.</p>
+<strong>Jogue sem internet, sem anúncios nem compras na aplicação.</strong>
+</div>
+<div class="copy" lang="pt-BR">
+<p>Seu parceiro jogou o ás. Você entrega o sete ou guarda a carta para depois?</p>
+<p>Faça dupla com Miguel e enfrente Ana e João. Ganhe vazas e acompanhe o placar. A primeira dupla a fazer quatro pontos vence a partida. Repita o tutorial quando quiser e escolha sua mesa e seu baralho.</p>
+<strong>Jogue offline, sem anúncios nem compras no app.</strong>
+</div>
+</div>
+<img class="shot copy" lang="en" src="assets/sueca-en.jpg" width="390" height="844" alt="Sueca table showing the trump suit, scores and your hand">
+<img class="shot copy" lang="pt-PT" src="assets/sueca-pt-PT.jpg" width="390" height="844" alt="Mesa de sueca com o trunfo, os pontos e as cartas na mão">
+<img class="shot copy" lang="pt-BR" src="assets/sueca-pt-BR.jpg" width="390" height="844" alt="Mesa de sueca com o trunfo, o placar e suas cartas">
+</div></section>
+<article id="support">
+<div class="copy" lang="en">
+<h2>Game support</h2>
+<p>For help, email <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Support">bluedash.dev@outlook.com</a>. Include your device model, iOS version and what happened. Please leave out private details.</p>
+<h3>Why can’t I play a card?</h3>
+<p>Follow the first suit if you can. Otherwise, play any card. Swipe up to play or tap once to select and again to confirm. Open the question mark to review the card values and replay the tutorial.</p>
+<h3>How do I change the sound or game speed?</h3>
+<p>Tap the gear to toggle sound effects and hints. Fast mode shortens computer turns and animations without changing the difficulty. Your language sets the direction for new matches, clockwise in Brazilian Portuguese and counterclockwise in English and European Portuguese. Direction changes take effect in a new match.</p>
+<h3>How do I keep my progress?</h3>
+<p>Resume on the same device. If the game stops responding, close and reopen it. Deleting the app and its data removes your save.</p>
+</div>
+<div class="copy" lang="pt-PT">
+<h2>Apoio ao jogador</h2>
+<p>Se precisar de ajuda, escreva para <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Apoio">bluedash.dev@outlook.com</a>. Indique o modelo do dispositivo, a versão do iOS e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<h3>Porque não consigo jogar uma carta?</h3>
+<p>Tem de assistir ao naipe da primeira carta se puder. Caso contrário, pode jogar qualquer carta. Deslize para cima ou toque uma vez para selecionar e outra para jogar. Toque no ponto de interrogação para consultar o valor das cartas ou repetir o tutorial.</p>
+<h3>Como altero o som ou o ritmo do jogo?</h3>
+<p>Toque na roda dentada para ligar ou desligar o som e as dicas. O ritmo rápido encurta as jogadas do computador e as animações sem alterar a dificuldade. Nos novos jogos, joga-se no sentido dos ponteiros do relógio em português do Brasil e no sentido inverso em português de Portugal e em inglês. A alteração do sentido aplica-se ao iniciar um novo jogo.</p>
+<h3>Como guardo o meu progresso?</h3>
+<p>Retome o jogo no mesmo dispositivo. Se a aplicação deixar de responder, feche-a e volte a abri-la. Se apagar a aplicação e os respetivos dados, perde o jogo guardado.</p>
+</div>
+<div class="copy" lang="pt-BR">
+<h2>Suporte ao jogador</h2>
+<p>Precisa de ajuda? Escreva para <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Suporte">bluedash.dev@outlook.com</a>. Informe o modelo do aparelho, a versão do iOS e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<h3>Por que não consigo jogar uma carta?</h3>
+<p>Se tiver uma carta do naipe que abriu a vaza, você precisa seguir esse naipe. Se não tiver, pode jogar qualquer carta. Deslize para cima ou toque uma vez para selecionar e outra para jogar. Toque no ponto de interrogação para conferir os valores das cartas ou repetir o tutorial.</p>
+<h3>Como mudar o som ou a velocidade da partida?</h3>
+<p>Toque na engrenagem para ativar ou desativar o som e as dicas. O modo rápido acelera as jogadas do computador e as animações sem mudar a dificuldade. Cada nova partida segue o sentido horário em português do Brasil e o anti-horário em português de Portugal e inglês. A mudança de sentido vale a partir da próxima partida.</p>
+<h3>Como manter meu progresso?</h3>
+<p>Continue a partida no mesmo aparelho. Se o app travar, feche e abra de novo. Excluir o app e os dados dele apaga o progresso salvo.</p>
+</div>
+</article>
+<article id="privacy">
+<div class="copy" lang="en">
+<h2>Privacy policy</h2>
+<p>Sueca · SVZ Team · 19 December 2026</p>
+<h3>Playing offline</h3>
+<p>You can play on iPhone or iPad without an account. Sueca saves your current match, moves, scores, statistics, settings and appearance choices on your device so you can resume. The portraits are included in the game. You do not need to provide a photo.</p>
+<p>This version does not send gameplay data to SVZ Team, use advertising or analytics services, or offer in-app purchases.</p>
+<h3>Managing your data</h3>
+<p>Deleting the app and its data removes local progress and preferences. Sueca has no game server from which we can restore them. Device backups are managed separately through your Apple settings.</p>
+<h3>Email and privacy requests</h3>
+<p>If you email us, we receive your address, message and any attachments. We use them to handle your request and keep them as needed to resolve it and meet applicable obligations. To ask about your data or request access, correction or deletion, contact SVZ Team at <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Email%20and%20privacy%20requests">bluedash.dev@outlook.com</a>.</p>
+<h3>Visiting this page</h3>
+<p>This page selects a language in your browser. You can change it at the top. GitHub Pages hosts the site and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<p>We will post updates here with a revised date. See <a href="#support">game support</a> for help.</p>
+</div>
+<div class="copy" lang="pt-PT">
+<h2>Política de privacidade</h2>
+<p>Sueca · SVZ Team · 19 de dezembro de 2026</p>
+<h3>Jogar sem ligação à internet</h3>
+<p>Pode jogar no iPhone ou iPad sem criar conta. Para poder retomar o jogo, a Sueca guarda no dispositivo a partida em curso, as jogadas, a pontuação, as estatísticas, as definições e as escolhas de personalização. Os retratos estão incluídos no jogo. Não precisa de enviar uma fotografia.</p>
+<p>Esta versão não envia dados das partidas à SVZ Team, não utiliza serviços de publicidade ou de análise de utilização e não inclui compras na aplicação.</p>
+<h3>Gerir os seus dados</h3>
+<p>Ao apagar a aplicação e os respetivos dados, elimina o progresso e as preferências locais. A Sueca não dispõe de um servidor que permita recuperá-los. Pode gerir as cópias de segurança do dispositivo em separado nas definições da Apple.</p>
+<h3>Contacto e privacidade</h3>
+<p>Se nos enviar um e-mail, recebemos o seu endereço, a mensagem e os eventuais anexos. Utilizamos estes dados para tratar do seu pedido e conservamo-los pelo tempo necessário para o resolver e cumprir as obrigações aplicáveis. Para esclarecer dúvidas ou solicitar o acesso, a retificação ou o apagamento dos seus dados, contacte a SVZ Team através de <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contacto%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
+<h3>Visitar esta página</h3>
+<p>O idioma é escolhido no seu navegador. Pode alterá-lo no topo da página. O GitHub Pages aloja o site e regista os endereços IP dos visitantes por motivos de segurança. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+<p>Publicaremos aqui as alterações com a nova data. Se precisar de ajuda, consulte o <a href="#support">apoio ao jogador</a>.</p>
+</div>
+<div class="copy" lang="pt-BR">
+<h2>Política de privacidade</h2>
+<p>Sueca · SVZ Team · 19 de dezembro de 2026</p>
+<h3>Jogar offline</h3>
+<p>Você pode jogar no iPhone ou iPad sem criar uma conta. Para que você possa continuar de onde parou, a Sueca salva no aparelho a partida em andamento, as jogadas, o placar, as estatísticas, as configurações e suas escolhas de personalização. Os avatares já vêm com o jogo. Você não precisa enviar uma foto.</p>
+<p>Esta versão não envia dados das partidas à SVZ Team, não usa serviços de publicidade ou análise de uso e não oferece compras no app.</p>
+<h3>Gerenciar seus dados</h3>
+<p>Excluir o app e os dados dele apaga o progresso e as preferências salvas no aparelho. A Sueca não tem um servidor de jogo para recuperar esses dados. Você pode gerenciar os backups do aparelho separadamente nos ajustes da Apple.</p>
+<h3>Contato e privacidade</h3>
+<p>Se você enviar um e-mail, receberemos seu endereço, a mensagem e os anexos que incluir. Usamos esses dados para atender ao pedido e os mantemos pelo tempo necessário para resolvê-lo e cumprir as obrigações aplicáveis. Para tirar dúvidas ou solicitar acesso, correção ou exclusão de dados, fale com a SVZ Team pelo e-mail <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contato%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
+<h3>Ao visitar esta página</h3>
+<p>A escolha do idioma acontece no seu navegador. Você pode mudá-lo no início da página. O GitHub Pages hospeda o site e registra os endereços IP dos visitantes por segurança. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+<p>Publicaremos as alterações aqui com a data atualizada. Se precisar de ajuda, acesse o <a href="#support">suporte ao jogador</a>.</p>
+</div>
+</article>
+</main>
+<footer>© 2026 SVZ Team · <a href="#game">↑ Sueca</a></footer>
+<script>
+const picker = document.querySelector('select')
+picker.value = lang
+picker.hidden = false
+picker.addEventListener('change', () => {
+  const url = new URL(location.href)
+  url.searchParams.set('lang', picker.value)
+  location.assign(url.href)
+})
+function updateTitle() {
+  const section = ['#support','#privacy'].includes(location.hash) ? location.hash : '#game'
+  const heading = document.querySelector(section + ' [lang="' + lang + '"] h2')
+  document.title = (heading ? heading.textContent + ' · ' : '') + 'Sueca · SVZ Team'
+}
+window.addEventListener('hashchange', updateTitle)
+updateTitle()
+</script>
+</body>
+</html>
