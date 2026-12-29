@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Join a friend · Solitaire Shores</title>
+  <meta property="og:title" content="A friend invited you to Solitaire Shores">
+  <meta property="og:image" content="https://svzdev.github.io/assets/solitaire-shores-bay.jpg">
+  <link rel="icon" href="assets/solitaire-shores-icon.png">
+  <link rel="stylesheet" href="assets/solitaire-shores.css">
+  <style>
+    body{text-align:center;font-size:18px}
+    .bay{height:clamp(126px,26vh,290px)}
+    main{max-width:580px;width:90%;padding:22px 0}
+    h1{font-size:clamp(31px,5vw,46px)}
+    p{line-height:1.4}
+    #open{display:block;max-width:340px;margin:18px auto;padding:12px 4px;background:#006766;color:white;font-size:21px;font-weight:bold;border-radius:32px;text-decoration:none}
+    #code{display:block;color:#693920;font:bold 26px/1.5 monospace;user-select:all}
+    a{display:inline-block;padding:10px}
+    small{display:block;font-size:16px}
+  </style>
+</head>
+<body>
+  <img class="bay" src="assets/solitaire-shores-bay.jpg" alt="A sunny day in Coral Cove">
+  <main>
+    <div class="label">Solitaire Shores</div>
+    <h1>Join your friend</h1>
+    <div id="invite" hidden>
+      <p>Open the game to review your invitation. You choose whether to add this friend.</p>
+      <a id="open">Open Solitaire Shores</a>
+      Friend code
+      <strong id="code"></strong>
+      <p>In version 1.5, look for <b>Cloud &amp; friends</b> in map settings. If you just installed the game, come back and tap the button again.</p>
+    </div>
+    <p id="missing">Ask your friend to send the full invitation link.</p>
+    <small>Get the game or check for updates</small>
+    <a href="https://apps.apple.com/app/id6847667206">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.solitaire.tripeaks.shores">Google Play</a>
+    <small><a href="solitaire-shores-support.html">Get help</a> · <a href="solitaire-shores-privacy-policy.html">Privacy</a></small>
+  </main>
+  <script>
+    const code = location.hash.slice(1).toUpperCase();
+    if (/^[0-9A-F]{12}$/.test(code)) {
+      document.getElementById('code').textContent = code.match(/.{4}/g).join(' ');
+      document.getElementById('open').href = 'com.solitaire.tripeaks.shores://invite/' + code;
+      document.getElementById('missing').hidden = true;
+      document.getElementById('invite').hidden = false;
+    }
+  </script>
+</body>
+</html>
