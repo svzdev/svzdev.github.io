@@ -20,7 +20,7 @@ header,#game{background:#073e32;color:#fff9e7}
 .bar{padding:18px 0;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #ffffff29}
 .brand{text-decoration:none;font:bold 1.6rem Georgia,serif;gap:.6rem}
 .brand img{border-radius:22%}
-nav{margin-left:auto;font-size:.94rem}
+nav{flex-wrap:wrap;margin-left:auto;font-size:.94rem}
 nav a{padding:10px 0}
 select{background:#0c5042;border:1px solid #ffffff66;color:white;border-radius:8px;padding:10px;font:inherit;font-size:1rem;max-width:100%}
 #game{background:radial-gradient(ellipse at 72% 58%,#10755b,transparent 60%),#073e32}
@@ -57,6 +57,7 @@ document.documentElement.lang = lang
 <nav>
 <a href="#support"><span class="copy" lang="en">Support</span><span class="copy" lang="pt-PT">Apoio</span><span class="copy" lang="pt-BR">Suporte</span></a>
 <a href="#privacy"><span class="copy" lang="en">Privacy</span><span class="copy" lang="pt-PT">Privacidade</span><span class="copy" lang="pt-BR">Privacidade</span></a>
+<a href="#delete-account"><span class="copy" lang="en">Delete account</span><span class="copy" lang="pt-PT">Eliminar conta</span><span class="copy" lang="pt-BR">Excluir conta</span></a>
 </nav>
 <select aria-label="Language / Idioma" hidden>
 <option lang="en" value="en">English</option>
@@ -98,7 +99,7 @@ document.documentElement.lang = lang
 <h3>How do I change the sound or game speed?</h3>
 <p>Tap the gear to toggle sound effects and hints. Fast mode shortens computer turns and animations without changing the difficulty. Your language sets the direction for new matches, clockwise in Brazilian Portuguese and counterclockwise in English and European Portuguese. Direction changes take effect in a new match.</p>
 <h3>How do I keep my progress?</h3>
-<p>Resume on the same device. If the game stops responding, close and reopen it. Deleting the app and its data removes your save.</p>
+<p>Guest progress stays on this device. Link your account in Settings before changing devices. Sign in with the same provider to restore synced progress.</p>
 </div>
 <div class="copy" lang="pt-PT">
 <h2>Apoio ao jogador</h2>
@@ -108,7 +109,7 @@ document.documentElement.lang = lang
 <h3>Como altero o som ou o ritmo do jogo?</h3>
 <p>Toque na roda dentada para ligar ou desligar o som e as dicas. O ritmo rápido encurta as jogadas do computador e as animações sem alterar a dificuldade. Nos novos jogos, joga-se no sentido dos ponteiros do relógio em português do Brasil e no sentido inverso em português de Portugal e em inglês. A alteração do sentido aplica-se ao iniciar um novo jogo.</p>
 <h3>Como guardo o meu progresso?</h3>
-<p>Retome o jogo no mesmo dispositivo. Se a aplicação deixar de responder, feche-a e volte a abri-la. Se apagar a aplicação e os respetivos dados, perde o jogo guardado.</p>
+<p>O progresso do visitante fica neste dispositivo. Antes de mudar de dispositivo, vincule a conta nas Definições. Inicie sessão com o mesmo fornecedor para recuperar o progresso sincronizado.</p>
 </div>
 <div class="copy" lang="pt-BR">
 <h2>Suporte ao jogador</h2>
@@ -118,19 +119,19 @@ document.documentElement.lang = lang
 <h3>Como mudar o som ou a velocidade da partida?</h3>
 <p>Toque na engrenagem para ativar ou desativar o som e as dicas. O modo rápido acelera as jogadas do computador e as animações sem mudar a dificuldade. Cada nova partida segue o sentido horário em português do Brasil e o anti-horário em português de Portugal e inglês. A mudança de sentido vale a partir da próxima partida.</p>
 <h3>Como manter meu progresso?</h3>
-<p>Continue a partida no mesmo aparelho. Se o app travar, feche e abra de novo. Excluir o app e os dados dele apaga o progresso salvo.</p>
+<p>O progresso do visitante fica neste aparelho. Antes de trocar de aparelho, vincule sua conta nas configurações. Entre com o mesmo provedor para recuperar o progresso sincronizado.</p>
 </div>
 </article>
 <article id="privacy">
 <div class="copy" lang="en">
 <h2>Privacy policy</h2>
-<p>Sueca Clássica · SVZ Team · 25 December 2026</p>
+<p>Sueca Clássica · SVZ Team · 31 December 2026</p>
 <h3>Playing offline</h3>
-<p>You can play on iPhone, iPad or Android without an account. Sueca saves your current match, moves, scores, statistics, settings and appearance choices on your device so you can resume. The portraits are included in the game. You do not need to provide a photo.</p>
+<p>You can play solo without signing in. This device stores your statistics, settings and appearance. The game includes portraits and does not require a photo.</p>
 <p>Starting with Sueca 1.2.0 for iOS and iPadOS and 1.2.2 for Android, Sueca asks whether to share usage data on first launch. You can change your choice in Settings → Share usage data. If you allow it, SVZ Team uses Supabase (United States) to understand return visits and improve gameplay. We send a random user ID, session and event IDs, event times, version, platform, language, mode, difficulty and events such as launch, first move and hand completion. Supabase processes the connection IP address. We do not send your hand or use these events for ads or cross-app tracking.</p>
 <p>You can decline and still play offline. Withdrawing permission stops new uploads and clears pending events on this device. Previously received data is kept only as needed for analysis. For deletion requests, contact us below.</p>
 <h3>Managing your data</h3>
-<p>Deleting the app and its data removes local progress and preferences. Sueca has no game server from which we can restore them. Device backups are managed separately through your device settings.</p>
+<p>For online play, our servers process a player ID, nickname, portrait, network connection and match actions to run tables and reconnect you. Other players see your nickname and portrait. Signing in with Apple or Google links a provider identifier to your player. We verify credentials and store session digests. Sessions last up to 90 days. We use our servers to sync linked players’ solo statistics and appearance. Game accounts and saves are separate from optional usage analytics. Uninstalling does not delete your server account. <a href="#delete-account">Request deletion</a>.</p>
 <h3>Email and privacy requests</h3>
 <p>If you email us, we receive your address, message and any attachments. We use them to handle your request and keep them as needed to resolve it and meet applicable obligations. To ask about your data or request access, correction or deletion, contact SVZ Team at <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Email%20and%20privacy%20requests">bluedash.dev@outlook.com</a>.</p>
 <h3>Visiting this page</h3>
@@ -139,13 +140,13 @@ document.documentElement.lang = lang
 </div>
 <div class="copy" lang="pt-PT">
 <h2>Política de privacidade</h2>
-<p>Sueca Clássica · SVZ Team · 25 de dezembro de 2026</p>
+<p>Sueca Clássica · SVZ Team · 31 de dezembro de 2026</p>
 <h3>Jogar sem ligação à internet</h3>
-<p>Pode jogar no iPhone, no iPad ou no Android sem criar conta. Para poder retomar o jogo, a Sueca guarda no dispositivo a partida em curso, as jogadas, a pontuação, as estatísticas, as definições e as escolhas de personalização. Os retratos estão incluídos no jogo. Não precisa de enviar uma fotografia.</p>
+<p>Pode jogar a solo sem iniciar sessão. As estatísticas, definições e opções de aspeto ficam no dispositivo. Os retratos já vêm no jogo. Não precisa de enviar uma fotografia.</p>
 <p>A partir da versão 1.2.0 para iOS e iPadOS e da 1.2.2 para Android, a Sueca pergunta na primeira abertura se aceita partilhar dados de uso. Pode alterar a escolha em Definições → Enviar dados de uso. Com a sua autorização, a SVZ Team utiliza o Supabase (Estados Unidos) para medir os regressos e melhorar o jogo. Enviamos um identificador aleatório de utilizador, identificadores de sessão e de evento, horas dos eventos, versão, plataforma, idioma, modo, dificuldade e ações como abrir o jogo, jogar a primeira carta e concluir a mão. O Supabase processa o endereço IP da ligação. Não enviamos as cartas da mão nem usamos estes dados para publicidade ou rastreio entre aplicações.</p>
 <p>Pode recusar e continuar a jogar sem internet. Retirar a autorização impede novos envios e elimina os eventos pendentes neste dispositivo. Conservamos os dados recebidos apenas enquanto necessários para a análise. Para pedir o apagamento, contacte-nos abaixo.</p>
 <h3>Gerir os seus dados</h3>
-<p>Ao apagar a aplicação e os respetivos dados, elimina o progresso e as preferências locais. A Sueca não dispõe de um servidor que permita recuperá-los. Pode gerir as cópias de segurança do dispositivo em separado nas definições do sistema.</p>
+<p>Para permitir o jogo online e a recuperação da ligação, os nossos servidores tratam o identificador de jogador, a alcunha, o retrato, a ligação de rede e as jogadas. Os outros jogadores veem a alcunha e o retrato. Ao iniciar sessão com a Apple ou a Google, associamos o identificador do fornecedor ao jogador, verificamos as credenciais e guardamos resumos criptográficos das sessões. Cada sessão dura até 90 dias. Sincronizamos as estatísticas a solo e o aspeto na nossa infraestrutura, separadamente da análise de utilização opcional. Desinstalar não elimina a conta no servidor. <a href="#delete-account">Pedir a eliminação</a>.</p>
 <h3>Contacto e privacidade</h3>
 <p>Se nos enviar um e-mail, recebemos o seu endereço, a mensagem e os eventuais anexos. Utilizamos estes dados para tratar do seu pedido e conservamo-los pelo tempo necessário para o resolver e cumprir as obrigações aplicáveis. Para esclarecer dúvidas ou solicitar o acesso, a retificação ou o apagamento dos seus dados, contacte a SVZ Team através de <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contacto%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
 <h3>Visitar esta página</h3>
@@ -154,19 +155,44 @@ document.documentElement.lang = lang
 </div>
 <div class="copy" lang="pt-BR">
 <h2>Política de privacidade</h2>
-<p>Sueca Clássica · SVZ Team · 25 de dezembro de 2026</p>
+<p>Sueca Clássica · SVZ Team · 31 de dezembro de 2026</p>
 <h3>Jogar offline</h3>
-<p>Você pode jogar no iPhone, no iPad ou no Android sem criar uma conta. Para que você possa continuar de onde parou, a Sueca salva no aparelho a partida em andamento, as jogadas, o placar, as estatísticas, as configurações e suas escolhas de personalização. Os avatares já vêm com o jogo. Você não precisa enviar uma foto.</p>
+<p>Você pode jogar sozinho sem fazer login. As estatísticas, configurações e opções de aparência ficam no aparelho. Os retratos vêm com o jogo. Você não precisa enviar uma foto.</p>
 <p>A partir da versão 1.2.0 para iOS e iPadOS e da 1.2.2 para Android, a Sueca pergunta na primeira abertura se você aceita compartilhar dados de uso. Você pode alterar sua escolha em Configurações → Enviar dados de uso. Com sua permissão, a SVZ Team usa o Supabase (Estados Unidos) para medir o retorno de jogadores e melhorar o jogo. Enviamos um ID aleatório de usuário, IDs de sessão e evento, horários dos eventos, versão, plataforma, idioma, modo, dificuldade e ações como abrir o jogo, jogar a primeira carta e terminar uma mão. O Supabase processa o endereço IP da conexão. Não enviamos as cartas da mão nem usamos esses dados para anúncios ou rastreamento entre apps.</p>
 <p>Você pode recusar e continuar jogando offline. Retirar a permissão interrompe novos envios e apaga os eventos pendentes no aparelho. Mantemos os dados recebidos apenas enquanto necessários para a análise. Para solicitar a exclusão, entre em contato abaixo.</p>
 <h3>Gerenciar seus dados</h3>
-<p>Excluir o app e os dados dele apaga o progresso e as preferências salvas no aparelho. A Sueca não tem um servidor de jogo para recuperar esses dados. Você pode gerenciar os backups do aparelho separadamente nos ajustes do sistema.</p>
+<p>Para manter as mesas online e reconectar você, nossos servidores processam o ID do jogador, apelido, retrato, conexão de rede e jogadas. Os outros jogadores veem o apelido e o retrato. Ao entrar com a Apple ou o Google, vinculamos o identificador do provedor ao jogador, verificamos as credenciais e guardamos resumos criptográficos das sessões. Cada sessão dura até 90 dias. Sincronizamos estatísticas individuais e aparência em nossos servidores, separadamente da análise de uso opcional. Desinstalar não exclui a conta do servidor. <a href="#delete-account">Solicitar exclusão</a>.</p>
 <h3>Contato e privacidade</h3>
 <p>Se você enviar um e-mail, receberemos seu endereço, a mensagem e os anexos que incluir. Usamos esses dados para atender ao pedido e os mantemos pelo tempo necessário para resolvê-lo e cumprir as obrigações aplicáveis. Para tirar dúvidas ou solicitar acesso, correção ou exclusão de dados, fale com a SVZ Team pelo e-mail <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contato%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
 <h3>Ao visitar esta página</h3>
 <p>A escolha do idioma acontece no seu navegador. Você pode mudá-lo no início da página. O GitHub Pages hospeda o site e registra os endereços IP dos visitantes por segurança. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
 <p>Publicaremos as alterações aqui com a data atualizada. Se precisar de ajuda, acesse o <a href="#support">suporte ao jogador</a>.</p>
 </div>
+</article>
+<article id="delete-account">
+<div class="copy" lang="en">
+<h2>Delete your Sueca Clássica account</h2>
+<p>In Settings, select Manage account → Delete account. Confirm your choice. Linked players must sign in again with the same account. Guests can delete their player on the original device.</p>
+<p>Without the app, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Delete%20account">email SVZ Team to request deletion</a> at bluedash.dev@outlook.com. Include your player ID if available and say whether you used Apple, Google or guest play. We verify ownership before deleting data. Never send a password, verification code or token.</p>
+<p>Deletion removes your linked identities, profile, active sessions and synced saves. Match records are detached from your player. We retain a digest of the retired guest credential to prevent reuse. Separate backups may persist until rotation. Clear local data on other devices. For optional analytics or support messages, include a separate request in your email.</p>
+</div>
+<div class="copy" lang="pt-PT">
+<h2>Eliminar a conta da Sueca Clássica</h2>
+<p>Nas Definições, selecione Gerir conta → Eliminar conta e confirme. Se a conta estiver vinculada, volte a iniciar sessão com a mesma conta. Como visitante, use o dispositivo original.</p>
+<p>Sem a aplicação, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Eliminar%20conta">peça a eliminação por e-mail à SVZ Team</a> através de bluedash.dev@outlook.com. Indique o ID de jogador, se disponível, e se usou Apple, Google ou o modo de visitante. Confirmamos a titularidade antes de eliminar os dados. Nunca envie palavras-passe, códigos de verificação ou tokens.</p>
+<p>Eliminamos as ligações de identidade, o perfil, as sessões e o progresso sincronizado. Desassociamos as partidas do jogador. Conservamos um resumo criptográfico da credencial de visitante para impedir a sua reutilização. As cópias de segurança podem persistir até à sua substituição. Apague os dados locais nos outros dispositivos. Para dados de utilização opcionais ou mensagens de apoio, inclua um pedido específico no e-mail.</p>
+</div>
+<div class="copy" lang="pt-BR">
+<h2>Excluir a conta do Sueca Clássica</h2>
+<p>Nas configurações, abra Gerir conta → Eliminar conta e confirme. Se a conta estiver vinculada, entre novamente com a mesma conta. Visitantes precisam usar o aparelho original.</p>
+<p>Sem o app, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Excluir%20conta">solicite a exclusão por e-mail à SVZ Team</a> em bluedash.dev@outlook.com. Informe seu ID de jogador, se disponível, e se usou Apple, Google ou o modo visitante. Verificamos a titularidade antes de excluir os dados. Nunca envie senhas, códigos de verificação ou tokens.</p>
+<p>Excluímos os vínculos de identidade, o perfil, as sessões e o progresso sincronizado. Desvinculamos as partidas do jogador. Mantemos um resumo criptográfico da credencial de visitante para impedir sua reutilização. Backups podem permanecer até a substituição. Apague os dados locais em outros aparelhos. Para dados de uso opcionais ou mensagens de suporte, inclua um pedido específico no e-mail.</p>
+</div>
+</article>
+<article id="terms">
+<div class="copy" lang="en"><h2>Terms of play</h2><p>Play fairly. Use only your own account. Do not automate play, interfere with matches or impersonate other players. Keep your device and login secure. Online play requires a connection. Guest saves may be lost if you clear local data. See our <a href="#privacy">privacy policy</a> or <a href="#support">contact support</a>.</p></div>
+<div class="copy" lang="pt-PT"><h2>Termos de utilização</h2><p>Jogue de forma leal e use apenas a sua conta. Não automatize jogadas, interfira nas partidas nem se faça passar por outras pessoas. Proteja o dispositivo e o acesso à conta. O jogo online requer ligação. Apagar os dados locais pode eliminar o progresso de visitante. Consulte a <a href="#privacy">privacidade</a> ou o <a href="#support">apoio</a>.</p></div>
+<div class="copy" lang="pt-BR"><h2>Termos de uso</h2><p>Jogue de forma justa e use apenas sua conta. Não automatize jogadas, interfira nas partidas ou se passe por outra pessoa. Proteja seu aparelho e seu acesso. Para jogar online é preciso ter conexão. Apagar os dados locais pode remover o progresso de visitante. Veja a <a href="#privacy">privacidade</a> ou o <a href="#support">suporte</a>.</p></div>
 </article>
 </main>
 <footer>© 2026 SVZ Team · <a href="#game">↑ Sueca</a></footer>
@@ -180,7 +206,7 @@ picker.addEventListener('change', () => {
   location.assign(url.href)
 })
 function updateTitle() {
-  const section = ['#support','#privacy'].includes(location.hash) ? location.hash : '#game'
+  const section = ['#support','#privacy','#delete-account','#terms'].includes(location.hash) ? location.hash : '#game'
   const heading = document.querySelector(section + ' [lang="' + lang + '"] h2')
   document.title = (heading ? heading.textContent + ' · ' : '') + 'Sueca Clássica · SVZ Team'
 }
