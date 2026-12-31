@@ -39,7 +39,12 @@ footer{font-size:.94rem;padding:1.5rem 0}
 .bar{gap:4px}.brand{font-size:1.2rem}nav{order:3;width:100%;justify-content:center;margin:6px 0 0}
 .hero{flex-direction:column}.shot{width:min(78%,265px)}article,.intro{padding-inline:6px}
 }
+.contact{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:.7rem 0;overflow-wrap:anywhere}
+.contact button,.contact a{font:inherit;font-weight:600;background:#073e32;color:#fff9e7;border:0;border-radius:8px;padding:.55rem .9rem;cursor:pointer}
+.contact a{background:transparent;color:#073e32;padding-inline:0}
+.contact button:focus-visible,.contact a:focus-visible{outline:3px solid #a85b12;outline-offset:3px}
 </style>
+<noscript><style>.contact button{display:none}</style></noscript>
 <script>
 const choose = tag => {
   const parts = tag.toLowerCase().split('-')
@@ -93,7 +98,8 @@ document.documentElement.lang = lang
 <article id="support">
 <div class="copy" lang="en">
 <h2>Game support</h2>
-<p>For help, email <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Support">bluedash.dev@outlook.com</a>. Include your device model, operating system version and what happened. Please leave out private details.</p>
+<p>For help, email SVZ Team. Include your device model, operating system version and what happened. Please leave out private details.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Support">Show support email</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Why can’t I play a card?</h3>
 <p>Follow the first suit if you can. Otherwise, play any card. Swipe up to play or tap a playable card (confirm with a second tap in earlier versions). Open the question mark to review the card values and replay the tutorial.</p>
 <h3>How do I change the sound or game speed?</h3>
@@ -103,7 +109,8 @@ document.documentElement.lang = lang
 </div>
 <div class="copy" lang="pt-PT">
 <h2>Apoio ao jogador</h2>
-<p>Se precisar de ajuda, escreva para <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Apoio">bluedash.dev@outlook.com</a>. Indique o modelo do dispositivo, a versão do sistema e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<p>Se precisar de ajuda, envie um e-mail à SVZ Team. Indique o modelo do dispositivo, a versão do sistema e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Apoio">Mostrar e-mail de apoio</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Porque não consigo jogar uma carta?</h3>
 <p>Tem de assistir ao naipe da primeira carta se puder. Caso contrário, pode jogar qualquer carta. Deslize para cima ou toque na carta que pretende jogar (nas versões anteriores, confirme com outro toque). Toque no ponto de interrogação para consultar o valor das cartas ou repetir o tutorial.</p>
 <h3>Como altero o som ou o ritmo do jogo?</h3>
@@ -113,7 +120,8 @@ document.documentElement.lang = lang
 </div>
 <div class="copy" lang="pt-BR">
 <h2>Suporte ao jogador</h2>
-<p>Precisa de ajuda? Escreva para <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Suporte">bluedash.dev@outlook.com</a>. Informe o modelo do aparelho, a versão do sistema e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<p>Precisa de ajuda? Envie um e-mail à SVZ Team. Informe o modelo do aparelho, a versão do sistema e o que aconteceu. Evite incluir dados pessoais desnecessários.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Suporte">Mostrar e-mail de suporte</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Por que não consigo jogar uma carta?</h3>
 <p>Se tiver uma carta do naipe que abriu a vaza, você precisa seguir esse naipe. Se não tiver, pode jogar qualquer carta. Deslize para cima ou toque na carta que pretende jogar (nas versões anteriores, confirme com outro toque). Toque no ponto de interrogação para conferir os valores das cartas ou repetir o tutorial.</p>
 <h3>Como mudar o som ou a velocidade da partida?</h3>
@@ -133,7 +141,8 @@ document.documentElement.lang = lang
 <h3>Managing your data</h3>
 <p>For online play, our servers process a player ID, nickname, portrait, network connection and match actions to run tables and reconnect you. Other players see your nickname and portrait. Signing in with Apple or Google links a provider identifier to your player. We verify credentials and store session digests. Sessions last up to 90 days. We use our servers to sync linked players’ solo statistics and appearance. Game accounts and saves are separate from optional usage analytics. Uninstalling does not delete your server account. <a href="#delete-account">Request deletion</a>.</p>
 <h3>Email and privacy requests</h3>
-<p>If you email us, we receive your address, message and any attachments. We use them to handle your request and keep them as needed to resolve it and meet applicable obligations. To ask about your data or request access, correction or deletion, contact SVZ Team at <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Email%20and%20privacy%20requests">bluedash.dev@outlook.com</a>.</p>
+<p>If you email us, we receive your address, message and any attachments. We use them to handle your request and keep them as needed to resolve it and meet applicable obligations. To ask about your data or request access, correction or deletion, contact SVZ Team.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Email%20and%20privacy%20requests">Show privacy email</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Visiting this page</h3>
 <p>This page selects a language in your browser. You can change it at the top. GitHub Pages hosts the site and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
 <p>We will post updates here with a revised date. See <a href="#support">game support</a> for help.</p>
@@ -148,7 +157,8 @@ document.documentElement.lang = lang
 <h3>Gerir os seus dados</h3>
 <p>Para permitir o jogo online e a recuperação da ligação, os nossos servidores tratam o identificador de jogador, a alcunha, o retrato, a ligação de rede e as jogadas. Os outros jogadores veem a alcunha e o retrato. Ao iniciar sessão com a Apple ou a Google, associamos o identificador do fornecedor ao jogador, verificamos as credenciais e guardamos resumos criptográficos das sessões. Cada sessão dura até 90 dias. Sincronizamos as estatísticas a solo e o aspeto na nossa infraestrutura, separadamente da análise de utilização opcional. Desinstalar não elimina a conta no servidor. <a href="#delete-account">Pedir a eliminação</a>.</p>
 <h3>Contacto e privacidade</h3>
-<p>Se nos enviar um e-mail, recebemos o seu endereço, a mensagem e os eventuais anexos. Utilizamos estes dados para tratar do seu pedido e conservamo-los pelo tempo necessário para o resolver e cumprir as obrigações aplicáveis. Para esclarecer dúvidas ou solicitar o acesso, a retificação ou o apagamento dos seus dados, contacte a SVZ Team através de <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contacto%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
+<p>Se nos enviar um e-mail, recebemos o seu endereço, a mensagem e os eventuais anexos. Utilizamos estes dados para tratar do seu pedido e conservamo-los pelo tempo necessário para o resolver e cumprir as obrigações aplicáveis. Para esclarecer dúvidas ou solicitar o acesso, a retificação ou o apagamento dos seus dados, contacte a SVZ Team.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Contacto%20e%20privacidade">Mostrar e-mail de privacidade</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Visitar esta página</h3>
 <p>O idioma é escolhido no seu navegador. Pode alterá-lo no topo da página. O GitHub Pages aloja o site e regista os endereços IP dos visitantes por motivos de segurança. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
 <p>Publicaremos aqui as alterações com a nova data. Se precisar de ajuda, consulte o <a href="#support">apoio ao jogador</a>.</p>
@@ -163,7 +173,8 @@ document.documentElement.lang = lang
 <h3>Gerenciar seus dados</h3>
 <p>Para manter as mesas online e reconectar você, nossos servidores processam o ID do jogador, apelido, retrato, conexão de rede e jogadas. Os outros jogadores veem o apelido e o retrato. Ao entrar com a Apple ou o Google, vinculamos o identificador do provedor ao jogador, verificamos as credenciais e guardamos resumos criptográficos das sessões. Cada sessão dura até 90 dias. Sincronizamos estatísticas individuais e aparência em nossos servidores, separadamente da análise de uso opcional. Desinstalar não exclui a conta do servidor. <a href="#delete-account">Solicitar exclusão</a>.</p>
 <h3>Contato e privacidade</h3>
-<p>Se você enviar um e-mail, receberemos seu endereço, a mensagem e os anexos que incluir. Usamos esses dados para atender ao pedido e os mantemos pelo tempo necessário para resolvê-lo e cumprir as obrigações aplicáveis. Para tirar dúvidas ou solicitar acesso, correção ou exclusão de dados, fale com a SVZ Team pelo e-mail <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20-%20Contato%20e%20privacidade">bluedash.dev@outlook.com</a>.</p>
+<p>Se você enviar um e-mail, receberemos seu endereço, a mensagem e os anexos que incluir. Usamos esses dados para atender ao pedido e os mantemos pelo tempo necessário para resolvê-lo e cumprir as obrigações aplicáveis. Para tirar dúvidas ou solicitar acesso, correção ou exclusão de dados, fale com a SVZ Team.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20-%20Contato%20e%20privacidade">Mostrar e-mail de privacidade</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <h3>Ao visitar esta página</h3>
 <p>A escolha do idioma acontece no seu navegador. Você pode mudá-lo no início da página. O GitHub Pages hospeda o site e registra os endereços IP dos visitantes por segurança. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
 <p>Publicaremos as alterações aqui com a data atualizada. Se precisar de ajuda, acesse o <a href="#support">suporte ao jogador</a>.</p>
@@ -173,19 +184,22 @@ document.documentElement.lang = lang
 <div class="copy" lang="en">
 <h2>Delete your Sueca Clássica account</h2>
 <p>In Settings, select Manage account → Delete account. Confirm your choice. Linked players must sign in again with the same account. Guests can delete their player on the original device.</p>
-<p>Without the app, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Delete%20account">email SVZ Team to request deletion</a> at bluedash.dev@outlook.com. Include your player ID if available and say whether you used Apple, Google or guest play. We verify ownership before deleting data. Never send a password, verification code or token.</p>
+<p>Without the app, email SVZ Team to request deletion. Include your player ID if available and say whether you used Apple, Google or guest play. We verify ownership before deleting data. Never send a password, verification code or token.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20Cl%C3%A1ssica%20-%20Delete%20account">Show email for account deletion</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <p>Deletion removes your linked identities, profile, active sessions and synced saves. Match records are detached from your player. We retain a digest of the retired guest credential to prevent reuse. Separate backups may persist until rotation. Clear local data on other devices. For optional analytics or support messages, include a separate request in your email.</p>
 </div>
 <div class="copy" lang="pt-PT">
 <h2>Eliminar a conta da Sueca Clássica</h2>
 <p>Nas Definições, selecione Gerir conta → Eliminar conta e confirme. Se a conta estiver vinculada, volte a iniciar sessão com a mesma conta. Como visitante, use o dispositivo original.</p>
-<p>Sem a aplicação, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Eliminar%20conta">peça a eliminação por e-mail à SVZ Team</a> através de bluedash.dev@outlook.com. Indique o ID de jogador, se disponível, e se usou Apple, Google ou o modo de visitante. Confirmamos a titularidade antes de eliminar os dados. Nunca envie palavras-passe, códigos de verificação ou tokens.</p>
+<p>Sem a aplicação, peça a eliminação por e-mail à SVZ Team. Indique o ID de jogador, se disponível, e se usou Apple, Google ou o modo de visitante. Confirmamos a titularidade antes de eliminar os dados. Nunca envie palavras-passe, códigos de verificação ou tokens.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20Cl%C3%A1ssica%20-%20Eliminar%20conta">Mostrar e-mail para eliminar a conta</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <p>Eliminamos as ligações de identidade, o perfil, as sessões e o progresso sincronizado. Desassociamos as partidas do jogador. Conservamos um resumo criptográfico da credencial de visitante para impedir a sua reutilização. As cópias de segurança podem persistir até à sua substituição. Apague os dados locais nos outros dispositivos. Para dados de utilização opcionais ou mensagens de apoio, inclua um pedido específico no e-mail.</p>
 </div>
 <div class="copy" lang="pt-BR">
 <h2>Excluir a conta do Sueca Clássica</h2>
 <p>Nas configurações, abra Gerir conta → Eliminar conta e confirme. Se a conta estiver vinculada, entre novamente com a mesma conta. Visitantes precisam usar o aparelho original.</p>
-<p>Sem o app, <a href="mailto:bluedash.dev@outlook.com?subject=Sueca%20Cl%C3%A1ssica%20-%20Excluir%20conta">solicite a exclusão por e-mail à SVZ Team</a> em bluedash.dev@outlook.com. Informe seu ID de jogador, se disponível, e se usou Apple, Google ou o modo visitante. Verificamos a titularidade antes de excluir os dados. Nunca envie senhas, códigos de verificação ou tokens.</p>
+<p>Sem o app, solicite a exclusão por e-mail à SVZ Team. Informe seu ID de jogador, se disponível, e se usou Apple, Google ou o modo visitante. Verificamos a titularidade antes de excluir os dados. Nunca envie senhas, códigos de verificação ou tokens.</p>
+<div class="contact"><button type="button" data-subject="Sueca%20Cl%C3%A1ssica%20-%20Excluir%20conta">Mostrar e-mail para excluir a conta</button><noscript>bluedash.dev [at] outlook [dot] com</noscript></div>
 <p>Excluímos os vínculos de identidade, o perfil, as sessões e o progresso sincronizado. Desvinculamos as partidas do jogador. Mantemos um resumo criptográfico da credencial de visitante para impedir sua reutilização. Backups podem permanecer até a substituição. Apague os dados locais em outros aparelhos. Para dados de uso opcionais ou mensagens de suporte, inclua um pedido específico no e-mail.</p>
 </div>
 </article>
@@ -197,6 +211,38 @@ document.documentElement.lang = lang
 </main>
 <footer>© 2026 SVZ Team · <a href="#game">↑ Sueca</a></footer>
 <script>
+const contactLabels = {
+  en: ['Copy email', 'Copied', 'Write email', 'Select and copy the address'],
+  'pt-PT': ['Copiar e-mail', 'Copiado', 'Escrever e-mail', 'Selecione e copie o endereço'],
+  'pt-BR': ['Copiar e-mail', 'Copiado', 'Escrever e-mail', 'Selecione e copie o endereço']
+}
+for (const reveal of document.querySelectorAll('[data-subject]')) {
+  reveal.onclick = () => {
+    const [copy, copied, write, manual] = contactLabels[lang]
+    const address = ['bluedash.dev', 'outlook.com'].join(String.fromCharCode(64))
+    const text = document.createElement('span')
+    text.textContent = address
+    const mail = document.createElement('a')
+    mail.href = 'mailto' + ':' + address + '?subject=' + reveal.dataset.subject
+    mail.textContent = write
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.textContent = copy
+    const status = document.createElement('span')
+    status.setAttribute('role', 'status')
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(address)
+        status.textContent = copied
+      } catch {
+        window.getSelection().selectAllChildren(text)
+        status.textContent = manual
+      }
+    }
+    reveal.replaceWith(text, button, mail, status)
+    button.focus()
+  }
+}
 const picker = document.querySelector('select')
 picker.value = lang
 picker.hidden = false
